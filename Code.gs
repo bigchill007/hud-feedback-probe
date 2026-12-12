@@ -5,6 +5,7 @@
 const SHEET_NAME = 'Responses';
 const HEADERS = [
   'timestamp', 'form_version',
+  'role', 'name',
   'version_choice', 'version_why',
   'A_let_them_talk', 'A_why',
   'B_summarize', 'B_why',
