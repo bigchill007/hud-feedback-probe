@@ -2,6 +2,8 @@
 
 Two parts: a Google Sheet that stores answers, and the page on GitHub Pages. About 15 minutes.
 
+> Already set up: responses go to the Google Sheet "Smart glasses feedback form: responses" (vijaymohan1567@gmail.com), through the Apps Script project "Smart glasses feedback form collector". The steps below are for setting it up again from scratch.
+
 ## 1. Make the response sheet (Google Apps Script)
 
 1. Create a new Google Sheet, for example "HUD probe responses".
