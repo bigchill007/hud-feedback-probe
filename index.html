@@ -31,6 +31,7 @@
   .kicker{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin:0 0 6px}
   h1,h2{margin:0 0 10px;line-height:1.15;letter-spacing:-.01em}
   h1{font-size:clamp(27px,7vw,36px)}
+  h1.big{font-size:clamp(32px,9vw,44px);color:var(--teal);margin-bottom:14px}
   h2{font-size:clamp(23px,6vw,30px)}
   h1:focus,h2:focus{outline:none}
   .lead{font-size:17px;color:#2b3132;margin:0 0 14px}
@@ -59,7 +60,7 @@
   .example{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:12px;padding:12px 14px;margin:6px 0 18px}
   .example b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
   .example p{margin:0;font-size:16px}
-  .ask{font-weight:600;font-size:17px;margin:0 0 12px}
+  .ask{font-weight:700;font-size:21px;line-height:1.3;margin:0 0 12px}
 
   /* symbol choices */
   fieldset{border:0;margin:0;padding:0;min-width:0}
@@ -195,11 +196,11 @@ STORY.forEach((s, i) => steps.push({ id:"story"+(i+1), html:`
   <div class="panel"><img src="${PANELS[i]}" alt="Comic panel ${i+1}: ${esc(s[1])}"></div>` }));
 
 steps.push({ id:"meaning", html:`
-  <p class="kicker">The symbols</p>
-  <h2 tabindex="-1">Each symbol stands for one kind of feedback</h2>
-  <div class="hud-demo">${svg("C1")}<p>The heart you just saw means “acknowledge a feeling”.</p></div>
+  <p class="kicker">Your turn</p>
+  <h1 class="big" tabindex="-1">Now, pick the symbol that says it best</h1>
+  <div class="hud-demo">${svg("C1")}<p>Each symbol stands for one kind of feedback. The heart you just saw means \u201cacknowledge a feeling\u201d.</p></div>
   <p class="lead">There are 6 kinds of feedback, so the glasses need 6 symbols. A symbol only shows for a moment while the student is talking with the patient, so it has to make sense at a glance.</p>
-  <div class="todo"><b>What you’ll do</b><p>For each kind of feedback, read a short example, then pick the symbol that best communicates it to you: the one you’d understand fastest and relate to most. If none of them work, say so.</p></div>` });
+  <div class="todo"><b>How to answer</b><p>For each kind of feedback, read when it shows and the example. Then tap the symbol you\u2019d understand fastest. If none of them work, tap \u201cNone of these fit\u201d.</p></div>` });
 
 CUES.forEach((c, i) => {
   const order = state._order[c.field];
